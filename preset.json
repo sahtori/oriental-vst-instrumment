@@ -1,0 +1,59 @@
+{
+  "name": "Maqam",
+  "manufacturer": "Maqam Studio",
+  "tuning": "12-TET",
+  "maqam": "chromatic",
+  "maqamName": "Chromatic (12-TET)",
+  "rootNote": 0,
+  "rootName": "C",
+  "centOffsets": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "voice": {
+    "engine": "oud",
+    "playMode": "legato",
+    "attack": 0.008,
+    "decay": 1.8,
+    "sustain": 0.18,
+    "release": 0.9,
+    "brightness": 0.36,
+    "bodyResonance": 0.9,
+    "detuneSpread": 0.2,
+    "pickOrBreath": 0.4,
+    "glide": 0.055,
+    "vibratoRate": 4.8,
+    "vibratoDepth": 0.18,
+    "vibratoDelay": 0.25,
+    "pitchBendRange": 2
+  },
+  "fx": {
+    "eqLow": 3.5,
+    "eqMid": 0.5,
+    "eqHigh": -2,
+    "drive": 0.1,
+    "chorusMix": 0.08,
+    "delayMix": 0.14,
+    "delayTime": 0.45,
+    "delayFeedback": 0.22,
+    "reverbSpace": "studio",
+    "reverbMix": 0.24,
+    "masterVolume": 0.82
+  },
+  "drone": {
+    "enabled": false,
+    "volume": 0.24,
+    "includeFifth": true,
+    "brightness": 0.22
+  }
+}
